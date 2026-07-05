@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "book_title": "Фёдор Михайлович Достоевский — Идиот (1869)",
+    "client_name": "Даниил Тарусин",
+    "client_phone": "89999999999",
+    "quantity": 1,
+    "date_issued": "2026-07-03 21:39",
+    "returned": true
+  },
+  {
+    "id": 2,
+    "book_title": "Говард Филлипс Лавкрафт — Зов Ктулху (1926)",
+    "client_name": "Даниил Тарусин",
+    "client_phone": "89999999999",
+    "quantity": 1,
+    "returned": true
+  },
+  {
+    "id": 3,
+    "book_title": "Жан-Поль Сартр — Бытие и ничто (1943)",
+    "client_name": "Опрятин Михаил",
+    "client_phone": "87777777777",
+    "quantity": 1,
+    "returned": true
+  },
+  {
+    "id": 4,
+    "book_title": "Говард Филлипс Лавкрафт — Зов Ктулху (1926)",
+    "client_name": "Лиара Т’Сони",
+    "client_phone": "86666666666",
+    "quantity": 1,
+    "returned": true
+  },
+  {
+    "id": 5,
+    "book_title": "Говард Филлипс Лавкрафт — Зов Ктулху (1926)",
+    "client_name": "Опрятин Михаил",
+    "client_phone": "87777777777",
+    "quantity": 1,
+    "returned": true
+  },
+  {
+    "id": 6,
+    "book_title": "Стивен Кинг — Кладбище домашних животных (1983)",
+    "client_name": "Лиара Т’Сони",
+    "client_phone": "86666666666",
+    "quantity": 1,
+    "returned": true
+  },
+  {
+    "id": 7,
+    "book_title": "Стивен Кинг — Кладбище домашних животных (1983)",
+    "client_name": "Лиара Т’Сони",
+    "client_phone": "86666666666",
+    "quantity": 1,
+    "returned": true
+  },
+  {
+    "id": 8,
+    "book_title": "Стивен Кинг — Кладбище домашних животных (1983)",
+    "client_name": "Даниил Тарусин",
+    "client_phone": "89999999999",
+    "quantity": 1,
+    "returned": true
+  },
+  {
+    "id": 9,
+    "book_title": "Стивен Кинг — Кладбище домашних животных (1983)",
+    "client_name": "Опрятин Михаил",
+    "client_phone": "87777777777",
+    "quantity": 1,
+    "returned": true
+  },
+  {
+    "id": 10,
+    "book_title": "Стивен Кинг — Кладбище домашних животных (1983)",
+    "client_name": "Даниил Тарусин",
+    "client_phone": "89999999999",
+    "quantity": 1,
+    "returned": true
+  },
+  {
+    "id": 11,
+    "book_title": "Стивен Кинг — Кладбище домашних животных (1983)",
+    "client_name": "Опрятин Михаил",
+    "client_phone": "87777777777",
+    "quantity": 1,
+    "returned": false
+  },
+  {
+    "id": 12,
+    "book_title": "Стивен Кинг — Кладбище домашних животных (1983)",
+    "client_name": "Опрятин Михаил",
+    "client_phone": "87777777777",
+    "quantity": 1,
+    "returned": false
+  },
+  {
+    "id": 13,
+    "book_title": "Стивен Кинг — Кладбище домашних животных (1983)",
+    "client_name": "Лиара Т’Сони",
+    "client_phone": "86666666666",
+    "quantity": 1,
+    "returned": false
+  },
+  {
+    "id": 14,
+    "book_title": "Стивен Кинг — Кладбище домашних животных (1983)",
+    "client_name": "Лиара Т’Сони",
+    "client_phone": "86666666666",
+    "quantity": 1,
+    "returned": false
+  },
+  {
+    "id": 15,
+    "book_title": "Стивен Кинг — Кладбище домашних животных (1983)",
+    "client_name": "Даниил Тарусин",
+    "client_phone": "89999999999",
+    "quantity": 1,
+    "returned": false
+  }
+]
